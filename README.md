@@ -81,7 +81,6 @@ Add to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.aftership]
-type = "http"
 url = "https://mcp.aftership.com/tracking/public"
 ```
 
@@ -129,6 +128,16 @@ Create `.vscode/mcp.json` in your workspace:
 
 ---
 
+## Data Privacy & Security
+
+AfterShip is committed to handling shipment data responsibly:
+
+- **No sensitive personal data returned.** Tracking responses include shipment status, carrier events, and estimated delivery dates. No personally identifiable information (PII) — such as recipient names, addresses, phone numbers, or payment details — is exposed through this API.
+- **Read-only.** This MCP server only retrieves tracking information. It cannot create, modify, or delete any data.
+- **Compliant by design.** AfterShip's infrastructure follows industry-standard security and compliance practices. For details, see [AfterShip's Security & Privacy policies](https://www.aftership.com/legal/privacy).
+
+---
+
 ## Fair Use Policy
 
 This MCP server is provided free of charge for personal and non-commercial use. To ensure reliable service for all users, AfterShip applies rate limits to this endpoint.
@@ -149,4 +158,3 @@ Built on the [Model Context Protocol](https://modelcontextprotocol.io) open stan
 
 - [AfterShip Tracking](https://www.aftership.com/track)
 - [AfterShip Returns Center](https://www.aftership.com/returns)
-
