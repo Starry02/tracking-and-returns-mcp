@@ -63,13 +63,6 @@ Ask your AI assistant things like:
 
 ## Installation
 
-### Claude.ai
-
-1. Open **Settings → Integrations**
-2. Click **Add remote MCP server**
-3. Enter the URL: `https://mcp.aftership.com/tracking/public`
-4. Save — no authentication needed
-
 ### Claude Code (CLI)
 
 ```bash
@@ -82,25 +75,15 @@ Verify:
 claude mcp list
 ```
 
-### Claude Desktop
+### Codex
 
-Edit the config file:
+Add to `~/.codex/config.toml`:
 
-- **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
-- **Windows:** `%APPDATA%\Claude\claude_desktop_config.json`
-
-```json
-{
-  "mcpServers": {
-    "aftership": {
-      "type": "http",
-      "url": "https://mcp.aftership.com/tracking/public"
-    }
-  }
-}
+```toml
+[mcp_servers.aftership]
+type = "http"
+url = "https://mcp.aftership.com/tracking/public"
 ```
-
-Restart Claude Desktop after saving.
 
 ### Cursor
 
@@ -110,7 +93,6 @@ Add to **Settings → Cursor Settings → MCP → Add new global MCP server**, o
 {
   "mcpServers": {
     "aftership": {
-      "type": "http",
       "url": "https://mcp.aftership.com/tracking/public"
     }
   }
@@ -125,7 +107,6 @@ Edit `~/.codeium/windsurf/mcp_config.json`:
 {
   "mcpServers": {
     "aftership": {
-      "type": "http",
       "url": "https://mcp.aftership.com/tracking/public"
     }
   }
