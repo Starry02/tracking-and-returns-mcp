@@ -54,7 +54,6 @@ claude mcp add --transport http aftership https://mcp.aftership.com/tracking/pub
 {
   "mcpServers": {
     "aftership": {
-      "type": "http",
       "url": "https://mcp.aftership.com/tracking/public"
     }
   }
@@ -69,7 +68,6 @@ Restart Claude Desktop after saving.
 {
   "mcpServers": {
     "aftership": {
-      "type": "http",
       "url": "https://mcp.aftership.com/tracking/public"
     }
   }
@@ -82,7 +80,6 @@ Restart Claude Desktop after saving.
 {
   "mcpServers": {
     "aftership": {
-      "type": "http",
       "url": "https://mcp.aftership.com/tracking/public"
     }
   }
